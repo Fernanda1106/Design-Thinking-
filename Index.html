@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wiki Design Thinking</title>
+  <style>
+    /* Paleta cromática Equipo 1 */
+    :root {
+      --beige-calido: #FAF8F5;
+      --azul-noche: #1F2937;
+      --beige-medio: #E9E4DC;
+      --rojo-uvm: #D32F2F;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      background-color: var(--beige-calido);
+      color: var(--azul-noche);
+    }
+
+    /* HEADER */
+    header {
+      background-color: var(--azul-noche);
+      color: var(--beige-calido);
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header .logo {
+      font-family: 'PT Sans Narrow', sans-serif;
+      font-size: 1.5em;
+    }
+    header nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    header nav a {
+      color: var(--beige-calido);
+      text-decoration: none;
+    }
+    header nav a:hover {
+      color: var(--rojo-uvm);
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background-color: var(--rojo-uvm);
+      color: var(--beige-calido);
+    }
+    .hero h1 {
+      font-family: 'PT Sans Narrow', sans-serif;
+      font-size: 2.8em;
+    }
+    .hero p {
+      font-family: 'Oxygen', sans-serif;
+      font-size: 1.2em;
+    }
+    .hero .btn {
+      background-color: var(--beige-calido);
+      color: var(--rojo-uvm);
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      font-family: 'Oxygen', sans-serif;
+    }
+    .hero .btn:hover {
+      background-color: var(--beige-medio);
+    }
+
+    /* INTRODUCCIÓN */
+    .intro {
+      padding: 40px;
+      text-align: center;
+    }
+
+    /* TEMAS */
+    .temas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .card {
+      background-color: var(--beige-medio);
+      border: 1px solid var(--azul-noche);
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .card h3 {
+      margin: 10px 0;
+    }
+    .card p {
+      font-size: 0.95em;
+      margin-bottom: 15px;
+    }
+    .card .btn {
+      background-color: var(--rojo-uvm);
+      color: var(--beige-calido);
+      padding: 8px 15px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .card .btn:hover {
+      background-color: var(--azul-noche);
+    }
+
+    /* RECURSOS */
+    .recursos {
+      padding: 40px;
+    }
+    .recursos h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .recursos article {
+      background-color: var(--beige-medio);
+      padding: 15px;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--azul-noche);
+      color: var(--beige-calido);
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: var(--beige-calido);
+      text-decoration: none;
+      margin: 0 5px;
+    }
+    footer a:hover {
+      color: var(--rojo-uvm);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">LOGO</div>
+    <nav>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Categorías</a></li>
+        <li><a href="#">Recursos</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Wiki Design Thinking</h1>
+    <p>Innovación centrada en las personas</p>
+    <a href="#" class="btn">Explorar contenidos</a>
+  </section>
+
+  <!-- INTRODUCCIÓN -->
+  <section class="intro">
+    <h2>Introducción</h2>
+    <p>El verdadero viaje empezó cuando decidimos salir de nuestra burbuja y aplicar la primera fase del Design Thinking: la empatía. Descubrimos que los usuarios no necesitaban más funciones, sino claridad y menos fricción emocional en su día a día.</p>
+  </section>
+
+  <!-- TEMAS -->
+  <section class="temas">
+  <div class="card">
+    <h3>Empatía</h3>
+    <p>Escuchar en lugar de asumir. Los usuarios buscaban claridad y menos fricción emocional.</p>
+    <a href="#" class="btn">Ver tema</a>
+  </div>
+  <div class="card">
+    <h3>Redefinir el reto</h3>
+    <p>Con creatividad sin límites, transformamos ideas absurdas en soluciones brillantes gracias al trabajo en equipo.</p>
+    <a href="#" class="btn">Ver tema</a>
+  </div>
+  <div class="card">
+    <h3>Prototipado</h3>
+    <p>Construimos prototipos rápidos y sencillos para aprender de los errores y mejorar con cada prueba.</p>
+    <a href="#" class="btn">Ver tema</a>
+  </div>
+  <div class="card">
+    <h3>Lección final</h3>
+    <p>La innovación nace de la humildad, la colaboración y la empatía compartida.</p>
+    <a href="#" class="btn">Ver tema</a>
+  </div>
+</section>
+
+  <!-- RECURSOS DESTACADOS -->
+  <section class="recursos">
+    <h2>Recursos destacados</h2>
+    <article>
+      <h3>Storytelling in Design Thinking</h3>
+      <p>Dam & Siang (2023) - Interaction Design Foundation</p>
+    </article>
+    <article>
+      <h3>Designing for Growth</h3>
+      <p>Liedtka & Ogilvie (2011) - Columbia University Press</p>
+    </article>
+    <article>
+      <h3>Field Guide to Human-Centered Design</h3>
+      <p>IDEO.org (2015)</p>
+    </article>
+<div class="video">
+  <iframe width="560" height="315" 
+    src="https://www.youtube.com/embed/LeoEnRjAYM0" 
+    title="Video Design Thinking" frameborder="0" allowfullscreen>
+  </iframe>
+</div>
+	
+  <!-- FOOTER -->
+  <footer>
+    <div class="links">
+      <a href="#">Inicio</a> | 
+      <a href="#">Categorías</a> | 
+      <a href="#">Recursos</a> | 
+      <a href="#">Material extra</a>
+    </div>
+    <div class="legal">
+      <a href="#">Aviso de privacidad</a> | 
+      <a href="#">Términos y condiciones</a>
+    </div>
+    <p>© Comunidad UVM</p>
+  </footer>
